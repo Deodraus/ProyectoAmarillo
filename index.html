@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Flores para Hasly</title>
+    <link rel="stylesheet" href="styles.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+    <div class="te-quiero">Te Quiero</div>
+    <div class="flowers">
+        <div class="flower">
+            <div class="stem"></div>
+            <div class="leaf"></div>
+            <div class="leaf right"></div>
+            <div class="center"></div>
+            <div class="petal petal1"></div>
+            <div class="petal petal2"></div>
+            <div class="petal petal3"></div>
+            <div class="petal petal4"></div>
+            <div class="petal petal5"></div>
+            <div class="petal petal6"></div>
+        </div>
+        <div class="flower">
+            <div class="stem"></div>
+            <div class="leaf"></div>
+            <div class="leaf right"></div>
+            <div class="center"></div>
+            <div class="petal petal1"></div>
+            <div class="petal petal2"></div>
+            <div class="petal petal3"></div>
+            <div class="petal petal4"></div>
+            <div class="petal petal5"></div>
+            <div class="petal petal6"></div>
+        </div>
+        <div class="flower">
+            <div class="stem"></div>
+            <div class="leaf"></div>
+            <div class="leaf right"></div>
+            <div class="center"></div>
+            <div class="petal petal1"></div>
+            <div class="petal petal2"></div>
+            <div class="petal petal3"></div>
+            <div class="petal petal4"></div>
+            <div class="petal petal5"></div>
+            <div class="petal petal6"></div>
+        </div>
+    </div>
+    <div class="messages-grid">
+        <div class="message">
+            Hasly, aunque no lo demuestre, te quiero. Espero pasar más tiempo contigo.
+        </div>
+        <div class="message">
+            Sé que las cosas no van a veces del todo bien, pero estoy orgulloso y feliz de lo que haces día a día, eres una mujer muy linda y fuerte... Nunca lo olvides.
+        </div>
+        <div class="message">
+            Quería decirte que eres una mujer increíble, trabajadora y muy valiosa. Admiro ver como le echas ganas cuando intentas programar a pesar de lo difícil que para ti es. Nunca olvides que estoy aquí siempre.
+        </div>
+        <div class="message">
+            Espero que nuestro último año (2026) juntos sea el mejor de todos.
+        </div>
+    </div>
+        <button id="recuerdo-btn">Clickea aquí (Abrelo unicamente cuando estes sola)</button>
+        <div class="recuerdo-container">
+            <a id="recuerdo-download" href="Recuerdo.jpg" download="Recuerdo.jpg" style="display:none;"></a>
+            <div id="recuerdo-img-container"></div>
+        </div>
+    <script>
+        document.getElementById('recuerdo-btn').addEventListener('click', function() {
+            document.getElementById('recuerdo-download').click();
+            const imgContainer = document.getElementById('recuerdo-img-container');
+            if (!imgContainer.querySelector('img')) {
+                const img = document.createElement('img');
+                img.src = 'recuerdo.jpg'; 
+                img.alt = 'Recuerdo antiguo';
+                img.style = 'margin-top:24px; max-width:320px; border-radius:16px; box-shadow:0 4px 24px #0008;';
+                imgContainer.appendChild(img);
+            }
+        });
+    </script>
+</body>
+</html>
